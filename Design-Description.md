@@ -35,8 +35,8 @@ This will be the official list of outputs that you can expect from this program,
     Estimated Total Max Power Output
     Estimated Total Power Capacity
     Expected Flight time (Via fuel cells)
-    Worst case time to escape planetary gravity using downward facing thrusters (if possible)
-    Worst case time to escape planetary gravity using main (rearward facing) thrusters (if possible)
+    Worst case time to escape planetary gravity using downward facing thrusters
+    Worst case time to escape planetary gravity using main (rearward facing) thrusters
 
    
 ## **Ship Database Tool**
