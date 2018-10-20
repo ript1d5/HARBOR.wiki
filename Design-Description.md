@@ -42,7 +42,7 @@ This will be the official list of outputs that you can expect from this program,
 ## **Ship Database Tool**
 The expected use of the database tool is to have a saved list of your ships characteristics that you can modify and save as you go through the process of designing your ship. The tool will use all of the data you have entered (and calculated) and consolidates them for ease of access to all of the information with a few clicks (rather than having to go back and add info over and over)
 
-#Changelog
-   Nothing Yet!
+## Changelog
+   Nothing yet!
 
 
