@@ -8,10 +8,10 @@ This list will be subject to change as the project progresses. Everything listed
 ### Atmosphere Calculator
     Ship Mass
     Number of downward facing thrusters, type and size
+    Number of rearward facing thrusters (propulsion thrusters) and type
     Planet Location (including option for custom gravity settings)
     
 ### Flight Characteristics
-    Number of rearward facing thrusters (propulsion thrusters) and type
     Number of forward facing thrusters (reversing/braking thrusters) and type
     Number of power sources (and type)
     Number of fuel cells (if applicable)
@@ -23,10 +23,10 @@ This list will be subject to change as the project progresses. Everything listed
     Expected Ship Function (Possibly add sub-menus for this category)
 
 ## **List of possible outputs using above inputs**
-This will be the official list of outputs that you can expect from this program, this is the area most subject to change depending on suggestions from the community or things I come up with.
+This will be the official list of outputs that you can expect from this program, this is the area most subject to change depending on suggestions from the community or things I come up with. NOTE: Max velocity as of right now is 100 meters per second. NOTE: All calculations will be done in the metric system (what the game uses)!
 
     Ship Flyable in Atmosphere of selected planet/gravity
-    Time to reach Max Speed in and out of atmosphere
+    Time needed to reach Max Speed in and out of atmosphere
     Estimated distance needed to reach max velocity (using main thrusters)
     Time needed to stop the ship from max velocity
     Estimated distance required to stop from max velocity (Using reversing thrusters)
@@ -35,12 +35,14 @@ This will be the official list of outputs that you can expect from this program,
     Estimated Total Max Power Output
     Estimated Total Power Capacity
     Expected Flight time (Via fuel cells)
-    Worst case time to escape planetary gravity (if possible)
+    Worst case time to escape planetary gravity using downward facing thrusters (if possible)
+    Worst case time to escape planetary gravity using main (rearward facing) thrusters (if possible)
+
    
 ## **Ship Database Tool**
-The expected use of the database tool is to have a saved list of your ships characteristics that you can modify and save as you go through the process of designing your ship. The tool will use all of the data you have entered (and calculated) and consolidates them for ease of access to all of the information with a few clicks (rather than having to go back and add info over and over again)
+The expected use of the database tool is to have a saved list of your ships characteristics that you can modify and save as you go through the process of designing your ship. The tool will use all of the data you have entered (and calculated) and consolidates them for ease of access to all of the information with a few clicks (rather than having to go back and add info over and over)
 
 #Changelog
-
+Nothing Yet!
 
 
