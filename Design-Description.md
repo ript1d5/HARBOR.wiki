@@ -17,7 +17,7 @@ This list will be subject to change as the project progresses. Everything listed
     Number of fuel cells (if applicable)
 
 ### Ship Classification Tool
-    Ship Dimensions (Length x Width x Height
+    Ship Dimensions (Length x Width x Height)
     Ship Mass
     Number of Gravity Generators
     Expected Ship Function (Possibly add sub-menus for this category)
