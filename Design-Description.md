@@ -28,7 +28,7 @@ This will be the official list of outputs that you can expect from this program,
     Ship Flyable in Atmosphere of selected planet/gravity
     Time needed to reach Max Speed in and out of atmosphere
     Estimated distance needed to reach max velocity (using main thrusters)
-    Time needed to stop the ship from max velocity
+    Time needed to stop the ship from max velocity (Using reversing thrusters)
     Estimated distance required to stop from max velocity (Using reversing thrusters)
     Estimated Total Main Engine Thrust Output at Max
     Estimated Total Power Usage at Max
@@ -38,12 +38,11 @@ This will be the official list of outputs that you can expect from this program,
     Estimated time to drain batteries due to engines
     Worst case time to escape planetary gravity using downward facing thrusters
     Worst case time to escape planetary gravity using main (rearward facing) thrusters
-
-   
+    Estimated Total Fuel/Power consumed during escape from planetary gravity
+    
+  
 ## **Ship Database Tool**
 The expected use of the database tool is to have a saved list of your ships characteristics that you can modify and save as you go through the process of designing your ship. The tool will use all of the data you have entered (and calculated) and consolidates them for ease of access to all of the information with a few clicks (rather than having to go back and add info over and over)
 
 ## Changelog
    Nothing yet!
-
-
