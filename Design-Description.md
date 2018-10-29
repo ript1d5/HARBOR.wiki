@@ -15,6 +15,7 @@ This list will be subject to change as the project progresses. Everything listed
     Number of forward facing thrusters (reversing/braking thrusters) and type
     Number of power sources (and type)
     Number of fuel cells (if applicable)
+    Number of Oxygen/Hydrogen Generators (if applicable)
 
 ### Ship Classification Tool
     Ship Dimensions (Length x Width x Height)
